@@ -2,6 +2,8 @@
 
 # NextMonitor
 
+![独立した NextLife モジュールを監視するチーム](assets/module-cover.jpg)
+
 [ワークフローとアルゴリズム（英語）](docs/WORKFLOW.md)
 
 > この非公開リポジトリは Framework 仕様を基に作成されています。実装、リリース、運用準備は個別に審査が必要です。Framework の元資料と履歴は保持されています。

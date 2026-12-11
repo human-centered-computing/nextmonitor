@@ -2,6 +2,8 @@
 
 # NextMonitor
 
+![团队监测独立运行的 NextLife 模块](assets/module-cover.jpg)
+
 [工作流程与算法（英文）](docs/WORKFLOW.md)
 
 > 本私有仓库以 Framework 规范为基础。实现、发布和运行就绪情况需要分别审查。Framework 的原始材料和历史记录均予保留。

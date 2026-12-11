@@ -2,6 +2,8 @@
 
 # NextMonitor
 
+![A team monitors independent NextLife modules](assets/module-cover.jpg)
+
 [Workflow and algorithm](docs/WORKFLOW.md)
 
 > This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
