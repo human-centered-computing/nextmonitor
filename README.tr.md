@@ -2,6 +2,10 @@
 
 # NextMonitor
 
+![Bir ekip bağımsız NextLife modüllerini izliyor](assets/module-cover.jpg)
+
+[İş akışı ve algoritma](docs/WORKFLOW.tr.md)
+
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
 >
 > [Kaynak tanım](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextMonitor/README.tr.md) · [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextMonitor)

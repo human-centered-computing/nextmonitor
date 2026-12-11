@@ -2,6 +2,10 @@
 
 # NextMonitor
 
+![A team monitors independent NextLife modules](assets/module-cover.jpg)
+
+[Workflow and algorithm](docs/WORKFLOW.md)
+
 > This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
 >
 > [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextMonitor/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextMonitor)
