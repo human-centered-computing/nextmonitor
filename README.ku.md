@@ -6,7 +6,7 @@
 
 [Herikîna kar û algorîtma (Îngilîzî)](docs/WORKFLOW.md)
 
-> Ev depo ya taybet li gorî taybetmendiyên Framework hatiye destpêkirin. Pêkanîn, weşandin û amadebûna xebitandinê pêdivî bi nirxandina cuda heye. Belge û dîroka orîjînal a Framework tên parastin.
+> Ev depo ya giştî li gorî taybetmendiyên Framework hatiye destpêkirin. Pêkanîn, weşandin û amadebûna xebitandinê pêdivî bi nirxandina cuda heye. Belge û dîroka orîjînal a Framework tên parastin.
 >
 > [Taybetmendiyên çavkaniyê](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextMonitor/README.md) · [Plansazî û analîz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextMonitor)
 
